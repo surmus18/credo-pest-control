@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Business Profile Registration Guide</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14213d;--pin:#e0442f;--teal:#0b6e6e;--soft:#eef3f6;--line:#d5dee5}
+body{font-family:'Poppins','Noto Sans Tamil',system-ui,sans-serif;color:#26334a;background:#fff;line-height:1.7}
+[data-lang="en"] .ta,[data-lang="ta"] .en{display:none!important}
+.topbar{position:sticky;top:0;z-index:20;background:var(--ink);padding:.6rem 0}
+.topbar .btn{font-weight:600;border-radius:50rem}
+.btn-on{background:#fff;color:var(--ink)}.btn-off{background:transparent;color:#fff;border:1px solid #fff5}
+.hero{background:var(--ink);color:#fff;padding:3.5rem 0 4.5rem}
+.hero h1{font-weight:700;font-size:clamp(1.8rem,4.5vw,2.9rem);line-height:1.25}
+.hero p{color:#c9d4e3;max-width:640px}
+.pin{width:64px;height:64px;background:var(--pin);border-radius:50% 50% 50% 0;transform:rotate(-45deg);display:flex;align-items:center;justify-content:center;margin-bottom:1.5rem}
+.pin i{width:22px;height:22px;background:#fff;border-radius:50%;display:block}
+h2.sec{font-weight:700;color:var(--ink);font-size:1.5rem;margin:3rem 0 1.2rem}
+.need{background:var(--soft);border-radius:12px;padding:1.5rem}
+.need li{margin-bottom:.4rem}
+.steps{position:relative;margin-left:22px;border-left:3px solid var(--line);padding-left:34px}
+.step{position:relative;margin-bottom:1.8rem}
+.step .n{position:absolute;left:-60px;top:0;width:42px;height:42px;border-radius:50%;background:var(--pin);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;border:4px solid #fff}
+.step h3{font-size:1.15rem;font-weight:600;color:var(--ink);margin-bottom:.4rem}
+.step ul{padding-left:1.1rem;margin-bottom:.3rem}
+.note{border-left:4px solid var(--teal);background:#e8f4f3;padding:.8rem 1rem;border-radius:0 8px 8px 0;font-size:.95rem;margin-top:.6rem}
+.warn{border-left-color:var(--pin);background:#fdeeea}
+code{color:var(--pin);background:#fdeeea;padding:.1rem .4rem;border-radius:4px}
+.do,.dont{border-radius:12px;padding:1.3rem;height:100%}
+.do{background:#e8f4f3}.dont{background:#fdeeea}
+.do h4,.dont h4{font-size:1.05rem;font-weight:600}
+.accordion-button:not(.collapsed){background:var(--soft);color:var(--ink)}
+footer{background:var(--soft);padding:1.5rem 0;margin-top:3rem;font-size:.9rem}
+@media print{.topbar{display:none}.hero{background:#fff!important;color:#000}.hero p{color:#333}}
+</style>
+</head>
+<body data-lang="en" id="app">
+
+<div class="topbar">
+  <div class="container d-flex justify-content-between align-items-center">
+    <span class="text-white fw-semibold"><span class="en">Google Business Guide</span><span class="ta">Google வணிக வழிகாட்டி</span></span>
+    <div>
+      <button class="btn btn-sm btn-on" id="b-en" onclick="setLang('en')">English</button>
+      <button class="btn btn-sm btn-off" id="b-ta" onclick="setLang('ta')">தமிழ்</button>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="container">
+    <div class="pin"><i></i></div>
+    <h1>
+      <span class="en">How to Add Your Shop to Google Search &amp; Google Maps</span>
+      <span class="ta">உங்கள் கடையை Google Search மற்றும் Google Maps-இல் சேர்ப்பது எப்படி</span>
+    </h1>
+    <p>
+      <span class="en">A step-by-step guide to create a free Google Business Profile with your shop name, location, phone number and photos, so customers can find you.</span>
+      <span class="ta">கடையின் பெயர், இடம், தொடர்பு எண், புகைப்படங்களுடன் இலவச Google Business Profile உருவாக்கும் படிப்படியான வழிகாட்டி. இதன் மூலம் வாடிக்கையாளர்கள் உங்களை எளிதாக கண்டுபிடிக்கலாம்.</span>
+    </p>
+  </div>
+</header>
+
+<main class="container" style="max-width:900px">
+
+  <h2 class="sec"><span class="en">What you need before you start</span><span class="ta">தொடங்கும் முன் தேவையானவை</span></h2>
+  <div class="need">
+    <div class="row">
+      <div class="col-md-6"><ul>
+        <li><span class="en">A Gmail / Google account</span><span class="ta">Gmail / Google கணக்கு</span></li>
+        <li><span class="en">Shop name exactly as on your name board</span><span class="ta">பெயர் பலகையில் உள்ளபடி கடையின் பெயர்</span></li>
+        <li><span class="en">Full address with PIN code</span><span class="ta">பின்கோடுடன் முழு முகவரி</span></li>
+        <li><span class="en">Phone number that is in working condition</span><span class="ta">இயங்கும் தொடர்பு எண்</span></li>
+      </ul></div>
+      <div class="col-md-6"><ul>
+        <li><span class="en">Business category (e.g. Grocery, Textiles, Restaurant)</span><span class="ta">வணிக வகை (எ.கா. மளிகை, ஜவுளி, உணவகம்)</span></li>
+        <li><span class="en">Opening and closing hours</span><span class="ta">திறக்கும் / மூடும் நேரம்</span></li>
+        <li><span class="en">Photos: logo, shop front, inside, products</span><span class="ta">புகைப்படங்கள்: லோகோ, கடை முன்புறம், உட்புறம், பொருட்கள்</span></li>
+        <li><span class="en">Proof: GST, shop licence, Udyam or electricity bill</span><span class="ta">ஆதாரம்: GST, கடை உரிமம், Udyam அல்லது மின் கட்டண ரசீது</span></li>
+      </ul></div>
+    </div>
+  </div>
+
+  <h2 class="sec"><span class="en">Step-by-step process</span><span class="ta">படிப்படியான செயல்முறை</span></h2>
+  <div class="steps">
+
+    <div class="step"><div class="n">1</div>
+      <h3><span class="en">Open Google Business Profile</span><span class="ta">Google Business Profile திறக்கவும்</span></h3>
+      <ul>
+        <li><span class="en">Go to <code>business.google.com</code> or search "Google Business Profile" and click <b>Manage now</b>.</span><span class="ta"><code>business.google.com</code> செல்லவும் அல்லது "Google Business Profile" என தேடி <b>Manage now</b> கிளிக் செய்யவும்.</span></li>
+        <li><span class="en">On phone: Google Maps app → profile icon → <b>Add your business</b>.</span><span class="ta">மொபைலில்: Google Maps app → profile icon → <b>Add your business</b>.</span></li>
+      </ul>
+    </div>
+
+    <div class="step"><div class="n">2</div>
+      <h3><span class="en">Sign in with your Google account</span><span class="ta">Google கணக்கில் உள்நுழையவும்</span></h3>
+      <ul><li><span class="en">Use a Gmail that you will keep for the business. Remember the password.</span><span class="ta">வணிகத்திற்காக நிரந்தரமாக பயன்படுத்தும் Gmail-ஐ தேர்வு செய்யவும். Password-ஐ நினைவில் வைத்துக்கொள்ளவும்.</span></li></ul>
+    </div>
+
+    <div class="step"><div class="n">3</div>
+      <h3><span class="en">Enter your shop name</span><span class="ta">கடையின் பெயரை உள்ளிடவும்</span></h3>
+      <ul><li><span class="en">Type the name exactly as written on your board.</span><span class="ta">பெயர் பலகையில் உள்ளபடியே தட்டச்சு செய்யவும்.</span></li></ul>
+      <div class="note warn"><span class="en">Do not add extra words like "best", "cheap" or a city name to the name. Google may reject or suspend the profile.</span><span class="ta">"best", "cheap" அல்லது ஊர் பெயர் போன்ற கூடுதல் வார்த்தைகளை சேர்க்க வேண்டாம். Google profile-ஐ நிராகரிக்கலாம் அல்லது முடக்கலாம்.</span></div>
+    </div>
+
+    <div class="step"><div class="n">4</div>
+      <h3><span class="en">Choose the business category</span><span class="ta">வணிக வகையை தேர்வு செய்யவும்</span></h3>
+      <ul><li><span class="en">Pick the one that best describes your main business (e.g. "Grocery store"). You can add more categories later.</span><span class="ta">உங்கள் முக்கிய வணிகத்திற்கு பொருந்தும் வகையை தேர்வு செய்யவும் (எ.கா. "Grocery store"). மற்ற வகைகளை பின்னர் சேர்க்கலாம்.</span></li></ul>
+    </div>
+
+    <div class="step"><div class="n">5</div>
+      <h3><span class="en">Add your location (Map pin)</span><span class="ta">இடத்தை சேர்க்கவும் (Map pin)</span></h3>
+      <ul>
+        <li><span class="en">Choose <b>Yes</b> for "Do you want to add a location customers can visit?"</span><span class="ta">"வாடிக்கையாளர்கள் வரக்கூடிய இடத்தை சேர்க்கவா?" என்பதற்கு <b>Yes</b> தேர்வு செய்யவும்.</span></li>
+        <li><span class="en">Fill door no., street, area, city, state and PIN code.</span><span class="ta">கதவு எண், தெரு, பகுதி, நகரம், மாநிலம், பின்கோடு ஆகியவற்றை நிரப்பவும்.</span></li>
+        <li><span class="en">Zoom into the map and drag the red pin exactly onto your shop.</span><span class="ta">Map-ஐ zoom செய்து, சிவப்பு pin-ஐ உங்கள் கடை இருக்கும் இடத்தில் சரியாக வைக்கவும்.</span></li>
+        <li><span class="en">If you only deliver to customers and have no shop to visit, choose <b>No</b> and set a service area.</span><span class="ta">கடைக்கு வாடிக்கையாளர் வராமல் டெலிவரி மட்டும் எனில் <b>No</b> தேர்வு செய்து service area கொடுக்கவும்.</span></li>
+      </ul>
+      <div class="note"><span class="en">Tip: Stand inside your shop and open Google Maps on your phone, then tap "Your location" to see the exact point.</span><span class="ta">குறிப்பு: கடைக்குள் நின்று மொபைலில் Google Maps திறந்து "Your location" தட்டினால் சரியான இடம் தெரியும்.</span></div>
+    </div>
+
+    <div class="step"><div class="n">6</div>
+      <h3><span class="en">Add contact details</span><span class="ta">தொடர்பு விவரங்களை சேர்க்கவும்</span></h3>
+      <ul>
+        <li><span class="en">Enter your phone number (with +91 if asked).</span><span class="ta">தொலைபேசி எண்ணை உள்ளிடவும் (கேட்டால் +91 உடன்).</span></li>
+        <li><span class="en">Add website or social media link if you have one. It is optional.</span><span class="ta">இணையதளம் அல்லது சமூக வலைதள லிங்க் இருந்தால் சேர்க்கவும். இது கட்டாயமில்லை.</span></li>
+      </ul>
+    </div>
+
+    <div class="step"><div class="n">7</div>
+      <h3><span class="en">Set hours and shop details</span><span class="ta">நேரம் மற்றும் கடை விவரங்கள்</span></h3>
+      <ul>
+        <li><span class="en">Set opening hours for each day and mark holidays.</span><span class="ta">ஒவ்வொரு நாளுக்கும் திறக்கும் நேரத்தை அமைத்து விடுமுறை நாட்களை குறிக்கவும்.</span></li>
+        <li><span class="en">Write a short description (what you sell, what makes you special).</span><span class="ta">சிறு விளக்கம் எழுதவும் (என்ன விற்கிறீர்கள், உங்கள் சிறப்பு என்ன).</span></li>
+        <li><span class="en">Add products or services with prices if possible.</span><span class="ta">முடிந்தால் பொருட்கள் / சேவைகளை விலையுடன் சேர்க்கவும்.</span></li>
+      </ul>
+    </div>
+
+    <div class="step"><div class="n">8</div>
+      <h3><span class="en">Upload photos</span><span class="ta">புகைப்படங்களை பதிவேற்றவும்</span></h3>
+      <ul>
+        <li><span class="en">Logo, cover photo, shop front with board, inside view, products. Add at least 5 clear photos.</span><span class="ta">லோகோ, cover photo, பெயர் பலகையுடன் கடை முன்புறம், உட்புறம், பொருட்கள். குறைந்தது 5 தெளிவான புகைப்படங்கள் சேர்க்கவும்.</span></li>
+        <li><span class="en">Use bright, sharp photos taken in daylight.</span><span class="ta">பகல் வெளிச்சத்தில் எடுத்த தெளிவான புகைப்படங்களை பயன்படுத்தவும்.</span></li>
+      </ul>
+    </div>
+
+    <div class="step"><div class="n">9</div>
+      <h3><span class="en">Verify your business</span><span class="ta">வணிகத்தை சரிபார்க்கவும் (Verification)</span></h3>
+      <p class="mb-1"><span class="en">Google will show the options available for you:</span><span class="ta">உங்களுக்கு கிடைக்கும் முறைகளை Google காண்பிக்கும்:</span></p>
+      <ul>
+        <li><span class="en"><b>Video:</b> record a short video showing the street, name board, shop entrance, inside of the shop and a proof document (licence / bill).</span><span class="ta"><b>Video:</b> தெரு, பெயர் பலகை, கடை நுழைவாயில், கடையின் உட்புறம் மற்றும் ஆதார ஆவணம் (உரிமம் / ரசீது) தெரியும்படி சிறு வீடியோ எடுக்கவும்.</span></li>
+        <li><span class="en"><b>Phone / SMS or Email:</b> enter the code Google sends.</span><span class="ta"><b>Phone / SMS அல்லது Email:</b> Google அனுப்பும் code-ஐ உள்ளிடவும்.</span></li>
+        <li><span class="en"><b>Postcard:</b> a 5-digit code comes by post to your shop address (can take 5 to 14 days). Enter it in your profile.</span><span class="ta"><b>Postcard:</b> 5 இலக்க code கடை முகவரிக்கு தபாலில் வரும் (5 முதல் 14 நாட்கள் ஆகலாம்). அதை profile-இல் உள்ளிடவும்.</span></li>
+      </ul>
+      <div class="note warn"><span class="en">Do not skip verification. Without it, your shop will not appear on Google Maps.</span><span class="ta">Verification-ஐ தவிர்க்க வேண்டாம். இது இல்லையெனில் உங்கள் கடை Google Maps-இல் தெரியாது.</span></div>
+    </div>
+
+    <div class="step"><div class="n">10</div>
+      <h3><span class="en">Go live and share</span><span class="ta">Profile வெளியாகும், பகிரவும்</span></h3>
+      <ul>
+        <li><span class="en">After approval, your shop usually appears on Search and Maps within a few days.</span><span class="ta">அங்கீகாரம் கிடைத்ததும் பொதுவாக சில நாட்களில் உங்கள் கடை Search மற்றும் Maps-இல் தெரியும்.</span></li>
+        <li><span class="en">Search your shop name on Google, copy the link or "Share" it with customers on WhatsApp.</span><span class="ta">Google-இல் உங்கள் கடை பெயரை தேடி, லிங்கை copy செய்து அல்லது "Share" மூலம் WhatsApp-இல் வாடிக்கையாளர்களுக்கு அனுப்பவும்.</span></li>
+        <li><span class="en">Ask happy customers for reviews and reply to them.</span><span class="ta">மகிழ்ச்சியான வாடிக்கையாளர்களிடம் reviews கேட்டு, அவற்றிற்கு பதிலளிக்கவும்.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 class="sec"><span class="en">Do's and Don'ts</span><span class="ta">செய்ய வேண்டியவை / கூடாதவை</span></h2>
+  <div class="row g-3">
+    <div class="col-md-6"><div class="do">
+      <h4><span class="en">Do</span><span class="ta">செய்யவும்</span></h4>
+      <ul class="mb-0">
+        <li><span class="en">Keep name, address and phone same everywhere (board, website, Facebook).</span><span class="ta">பெயர், முகவரி, எண் அனைத்து இடங்களிலும் ஒரே மாதிரி இருக்கட்டும்.</span></li>
+        <li><span class="en">Update hours during festivals and holidays.</span><span class="ta">பண்டிகை, விடுமுறை நாட்களில் நேரத்தை புதுப்பிக்கவும்.</span></li>
+        <li><span class="en">Add new photos regularly.</span><span class="ta">புதிய புகைப்படங்களை தொடர்ந்து சேர்க்கவும்.</span></li>
+      </ul>
+    </div></div>
+    <div class="col-md-6"><div class="dont">
+      <h4><span class="en">Don't</span><span class="ta">செய்ய வேண்டாம்</span></h4>
+      <ul class="mb-0">
+        <li><span class="en">Do not give a fake address or a P.O. box.</span><span class="ta">போலி முகவரி அல்லது P.O. box கொடுக்க வேண்டாம்.</span></li>
+        <li><span class="en">Do not create two profiles for the same shop.</span><span class="ta">ஒரே கடைக்கு இரண்டு profile உருவாக்க வேண்டாம்.</span></li>
+        <li><span class="en">Do not buy fake reviews.</span><span class="ta">போலி reviews வாங்க வேண்டாம்.</span></li>
+      </ul>
+    </div></div>
+  </div>
+
+  <h2 class="sec"><span class="en">Common problems</span><span class="ta">பொதுவான சிக்கல்கள்</span></h2>
+  <div class="accordion" id="faq">
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#f1"><span class="en">The shop already exists on Maps</span><span class="ta">கடை ஏற்கனவே Maps-இல் உள்ளது</span></button></h2>
+      <div id="f1" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body"><span class="en">Search your shop on Google Maps, open it and click <b>Claim this business</b> or <b>Own this business?</b>. Do not create a new one.</span><span class="ta">Google Maps-இல் கடையை தேடி திறந்து <b>Claim this business</b> அல்லது <b>Own this business?</b> கிளிக் செய்யவும். புதிதாக உருவாக்க வேண்டாம்.</span></div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#f2"><span class="en">Verification failed</span><span class="ta">Verification தோல்வி</span></button></h2>
+      <div id="f2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body"><span class="en">Record the video again in one continuous take. Show the board, street and shop interior clearly, and keep the proof document visible.</span><span class="ta">வீடியோவை இடைவெளியின்றி ஒரே முறையில் மீண்டும் எடுக்கவும். பெயர் பலகை, தெரு, கடை உட்புறம் தெளிவாகவும், ஆதார ஆவணமும் தெரிய வேண்டும்.</span></div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#f3"><span class="en">The map pin is in the wrong place</span><span class="ta">Map pin தவறான இடத்தில் உள்ளது</span></button></h2>
+      <div id="f3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body"><span class="en">Open your profile → <b>Edit profile</b> → <b>Business location</b>, then drag the pin to the correct spot and save.</span><span class="ta">Profile திறந்து → <b>Edit profile</b> → <b>Business location</b> சென்று pin-ஐ சரியான இடத்திற்கு இழுத்து save செய்யவும்.</span></div></div></div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="container text-center">
+    <span class="en">Google Business Profile is free. Never pay anyone who promises "guaranteed ranking".</span>
+    <span class="ta">Google Business Profile இலவசம். "உறுதியான ranking" என்று கூறி யாருக்கும் பணம் கொடுக்க வேண்டாம்.</span>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+function setLang(l){
+  document.getElementById('app').setAttribute('data-lang',l);
+  document.documentElement.lang=l;
+  document.getElementById('b-en').className='btn btn-sm '+(l==='en'?'btn-on':'btn-off');
+  document.getElementById('b-ta').className='btn btn-sm '+(l==='ta'?'btn-on':'btn-off');
+  try{localStorage.setItem('lang',l)}catch(e){}
+}
+try{var s=localStorage.getItem('lang');if(s)setLang(s)}catch(e){}
+</script>
+</body>
+</html>
